@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" />
+        <link rel="Stylesheet" type="text/css" href="style.css" />
+        <link rel="Stylesheet" type="text/css" href="prettify/prettify.css" />
+	<script type="text/javascript" src="prettify/prettify.js"></script>
+	<!--
+        <link rel="Stylesheet" type="text/css" href="highlight/styles/default.min.css" />
+	<script type="text/javascript" src="highlight/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script>
+        -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/4.0.0/tex-mml-chtml.js"></script>
+	<!--
+        <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+	<script type="text/javascript" src="MathJax/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+	<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/latest.js?config=TeX-MML-AM_CHTML"></script>
+	-->
+	<script type="text/javascript">
+	   window.onload = function () {
+			prettyPrint ();
+		}
+	</script>
+        <title>测试MathJax和prettify</title>
+    </head>
+    <body>
+        <center>
+                <h1>测试MathJax和prettify</h1>
+        </center>
+        <hr/>
+        <div class="content">
+        
+
+<ul>
+<li>
+MathJax test
+
+</ul>
+<p>
+\( x^2 \)
+</p>
+
+<ul>
+<li>
+prettify test 1
+<pre class="prettyprint lang-c++ linenums:3">
+int main () {
+    printf ("hello, world\n");
+    return 0;
+}
+</pre>
+
+<li>
+prettify test 2
+<pre class="prettyprint lang-python">
+ def hello(world):
+     for x in range(10):
+         print("Hello {0} number {1}".format(world, x))
+</pre>
+
+</ul>
+
+        </div>
+        <hr/>
+        <center>
+            更新时间：2025-12-01
+        <center>
+    </body>
+</html>
