@@ -1,0 +1,59 @@
+<html>
+<head>
+<title>
+主页
+</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<!--
+<meta http-equiv="refresh" content="5;http://219.139.196.114:56308/colearnhub/" />
+-->
+<META HTTP-EQUIV="Pragma" CONTENT="no-cache">
+<META HTTP-EQUIV="Cache-Control" CONTENT="no-cache, no-store, must-revalidate">
+<META HTTP-EQUIV="Expires" CONTENT="0">
+<META HTTP-EQUIV="last-modified" CONTENT="2025年 02月 14日 星期五 23:11:03 GMT">
+<!--
+<script type="text/javascript" src="https://oylwust.github.io/wip.txt"></script>
+-->
+<script type="text/javascript" src="https://oylwust.frama.io/wip/wip.txt"></script>
+</head>
+<body onload='getdata();'>
+<center>
+<h1>主页</h1>
+<hr>
+<h3><font color=blue>如无法进入，请按 F5 或点击按钮<input type=button value="刷新" onclick="location.reload()">刷新此页面</font></h3>
+<h3><font color=red>如仍无法进入，请按 CTRL-F5 刷新此页面</font></h3>
+<!--
+更新时间：2025年 02月 15日 星期六 07:10:03 CST
+-->
+<br>
+<div id="page_url_oyl_namelist"></div>
+<hr>
+<div id="ip"></div>
+<hr>
+</center>
+</body>
+</html>
+
+<script type="text/javascript">
+    // 启动时调用
+    function getdata () {
+        var url_root = "http://" + ip + ":56308";
+        var data = "";
+        // oyl-pub
+        data = "<h2><a href='" + url_root + "/school16/2026/'>钢城十六中2026年元旦</a></h2>";
+        showdata ("page_url_oyl_namelist", data);
+
+        // ip
+        data = "<div><h3>ip: " + ip + "</h3></div";
+        data = data + "<div><h3>更新时间：" + ip_update_date + "</h3></div>";
+        showdata ("ip", data);
+    }
+
+    // 在指定的div中显示数据
+    // id: div的id
+    // data: 显示的数据
+    function showdata (id, data) {
+        var obj = document.getElementById (id);
+        obj.innerHTML = data;
+    }
+</script>

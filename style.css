@@ -11,13 +11,35 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 1.5em;
   margin-bottom: 0.5em;
 }
-
-h1 {font-size: 2em; color: #000000;}
-h2 {font-size: 1.8em; color: #404040;}
-h3 {font-size: 1.6em; color: #707070;}
-h4 {font-size: 1.4em; color: #909090;}
-h5 {font-size: 1.2em; color: #989898;}
-h6 {font-size: 1em; color: #9c9c9c;}
+/* 字体大小 */
+h1 {font-size: 2em;}
+h2 {font-size: 1.8em;}
+h3 {font-size: 1.6em;}
+h4 {font-size: 1.4em;}
+h5 {font-size: 1.2em;}
+h6 {font-size: 1em;}
+/* 颜色 */
+/* 使用单色系的深浅渐变，体现层级关系 */
+/* h1 { color: #1a237e; }  /* 深蓝紫 */
+/* h2 { color: #283593; }  /* 蓝紫 */
+/* h3 { color: #3949ab; }  /* 中等蓝紫 */
+/* h4 { color: #5c6bc0; }  /* 浅蓝紫 */
+/* h5 { color: #7986cb; }  /* 更浅蓝紫 */
+/* h6 { color: #9fa8da; }  /* 最浅蓝紫 */
+/* 柔和 */
+/* h1 { color: #F44336; } /* Material Red 500 */
+/* h2 { color: #2196F3; } /* Material Blue 500 */
+/* h3 { color: #4CAF50; } /* Material Green 500 */
+/* h4 { color: #9C27B0; } /* Material Purple 500 */
+/* h5 { color: #00BCD4; } /* Material Cyan 500 */
+/* h6 { color: #FF9800; } /* Material Orange 500 */
+/* 醒目 */
+h1 { color: #C62828; } /* 深红色 */
+h2 { color: #1565C0; } /* 深蓝色 */
+h3 { color: #2E7D32; } /* 深绿色 */
+h4 { color: #6A1B9A; } /* 深紫色 */
+h5 { color: #00838F; } /* 深青色 */
+h6 { color: #F57C00; } /* 深橙色 */
 
 p, pre, blockquote, table, ul, ol, dl {
   margin-top: 1em;
